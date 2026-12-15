@@ -58,7 +58,7 @@ MIT
 
 - 🤖 **Telegram Shop Bot:** [@AIfreeapi_bot](https://t.me/AIfreeapi_bot)
 - 📢 **Telegram Channel:** [@channel234443](https://t.me/channel234443)
-- 📖 **Dev.to:** [@ai_dev_tools](https://dev.to/ai_dev_tools)
+- 📖 **Dev.to:** [@ai_dev_tools](https://dev.to/aidevtools)
 - 🐦 **X/Twitter:** [@JetSettydutx](https://x.com/JetSettydutx)
 - 📝 **Hashnode:** [@aidevtools](https://hashnode.com/@aidevtools)
 - 💻 **GitHub (Main):** [github.com/pol11kkd/ai-dev-tools](https://github.com/pol11kkd/ai-dev-tools)
